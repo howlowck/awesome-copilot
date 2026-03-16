@@ -1,0 +1,39 @@
+{
+	"name": "awesome-copilot",
+	"metadata": {
+		"description": "A curated list of awesome plugins for your development",
+		"version": "1.0.0",
+		"pluginRoot": "./plugins"
+	},
+	"owner": {
+		"name": "GitHub",
+		"email": "copilot@github.com"
+	},
+	"plugins": [
+		{
+			"name": "oh-my-lord",
+			"description": "The AI agent harness for GitHub Copilot CLI — multi-agent orchestration with specialized roles in the form of LOTR characters.",
+			"version": "1.0.0",
+			"author": {
+				"name": "Howlowck",
+				"url": "https://github.com/howlowck"
+			},
+			"homepage": "https://github.com/howlowck/oh-my-lord",
+			"keywords": [
+				"ai",
+				"agent",
+				"copilot",
+				"lotr",
+				"orchestration",
+				"multi-agent"
+			],
+			"license": "MIT",
+			"repository": "https://github.com/howlowck/oh-my-lord",
+			"source": {
+				"source": "github",
+				"repo": "howlowck/oh-my-lord",
+				"path": "."
+			}
+		}
+	]
+}
