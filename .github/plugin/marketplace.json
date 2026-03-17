@@ -13,7 +13,7 @@
 		{
 			"name": "oh-my-lord",
 			"description": "The AI agent harness with Lord of the Rings theme. See https://github.com/howlowck/oh-my-lord for more details.",
-			"version": "1.0.0",
+			"version": "1.1.0",
 			"author": {
 				"name": "Howlowck",
 				"url": "https://github.com/howlowck"
