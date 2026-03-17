@@ -6,13 +6,13 @@
 		"pluginRoot": "./plugins"
 	},
 	"owner": {
-		"name": "GitHub",
-		"email": "copilot@github.com"
+		"name": "Hao Luo",
+		"email": "howlowck@gmail.com"
 	},
 	"plugins": [
 		{
 			"name": "oh-my-lord",
-			"description": "The AI agent harness for GitHub Copilot CLI — multi-agent orchestration with specialized roles in the form of LOTR characters.",
+			"description": "The AI agent harness with Lord of the Rings theme. See https://github.com/howlowck/oh-my-lord for more details.",
 			"version": "1.0.0",
 			"author": {
 				"name": "Howlowck",
